@@ -16,7 +16,6 @@
 require_once __DIR__ . '/../db.php';
 require_once __DIR__ . '/../includes/HalkodeService.php';
 
-date_default_timezone_set('Europe/Istanbul');
 
 $return = (($_GET['tur'] ?? '') === 'return');
 $db     = Database::getInstance();

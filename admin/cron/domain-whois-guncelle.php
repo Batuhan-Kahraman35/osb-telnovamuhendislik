@@ -27,8 +27,6 @@ if (function_exists('mb_internal_encoding')) {
     mb_internal_encoding('UTF-8');
 }
 
-// Zaman dilimi
-date_default_timezone_set('Europe/Istanbul');
 
 // Test modu kontrolç
 $isTestMode = isset($_GET['test']);
